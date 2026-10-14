@@ -19,7 +19,7 @@ Name:		uhd
 Version:	4.10.0.0
 #%%global images_ver %%{version}
 %global images_ver 4.10.0.0
-Release:	2
+Release:	3
 Summary:	Universal Hardware Driver for Ettus Research products
 License:	GPL-3.0-or-later
 Group:		Communications/Radio
@@ -54,7 +54,7 @@ BuildRequires:	sdcc
 BuildRequires:	sed
 %endif
 %if %{with python}
-BuildRequires:	pkgconfig(python)
+BuildRequires:	pkgconfig(python3)
 BuildRequires:	python%{pyver}dist(mako)
 BuildRequires:	python%{pyver}dist(numpy)
 BuildRequires:	python%{pyver}dist(requests)
