@@ -53,6 +53,9 @@ BuildRequires:	cmake(gRPC)
 BuildRequires:	pkgconfig(ncurses)
 BuildRequires:	pkgconfig(orc-0.4)
 BuildRequires:	pkgconfig(udev)
+# gRPC's cmake export lists /usr/lib64/libsystemd.so. That symlink is in
+# libsystemd-devel, and grpc-devel's cmake(systemd) provide does not pull it.
+BuildRequires:	pkgconfig(libsystemd)
 BuildRequires:	doxygen
 BuildRequires:	python%{pyver}dist(mako)
 BuildRequires:	python%{pyver}dist(docutils)
