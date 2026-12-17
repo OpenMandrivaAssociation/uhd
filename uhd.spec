@@ -28,6 +28,9 @@ Source0:	%{URL}/archive/v%{version}/%{name}-%{version}.tar.gz
 # uhd firmware
 Source1:	%{URL}/releases/download/v%{images_ver}/uhd-images_%{images_ver}.tar.xz
 Source100:	uhd.rpmlintrc
+# FindProtobuf's module mode defines only the legacy targets. protobuf 7's
+# cmake config then refuses to load because the upb targets are missing.
+Patch0:		uhd-4.11.0.0-protobuf-config.patch
 
 BuildRequires:	cmake
 BuildRequires:	cmake(pybind11)
