@@ -43,6 +43,8 @@ BuildRequires:	ninja
 BuildRequires:	pkgconfig(libgps)
 BuildRequires:	pkgconfig(libpcap)
 BuildRequires:	pkgconfig(libusb-1.0)
+BuildRequires:	cmake(protobuf)
+BuildRequires:	cmake(gRPC)
 BuildRequires:	pkgconfig(ncurses)
 BuildRequires:	pkgconfig(orc-0.4)
 BuildRequires:	pkgconfig(udev)
@@ -59,6 +61,7 @@ BuildRequires:	python%{pyver}dist(mako)
 BuildRequires:	python%{pyver}dist(numpy)
 BuildRequires:	python%{pyver}dist(requests)
 BuildRequires:	python%{pyver}dist(setuptools)
+BuildRequires:	python%{pyver}dist(ruamel.yaml)
 %endif
 
 Requires:	%{libname} = %{EVRD}
