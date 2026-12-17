@@ -16,10 +16,10 @@
 %define devname	%mklibname -d %{name}
 
 Name:		uhd
-Version:	4.10.0.0
+Version:	4.11.0.0
 #%%global images_ver %%{version}
-%global images_ver 4.10.0.0
-Release:	4
+%global images_ver 4.11.0.0
+Release:	1
 Summary:	Universal Hardware Driver for Ettus Research products
 License:	GPL-3.0-or-later
 Group:		Communications/Radio
