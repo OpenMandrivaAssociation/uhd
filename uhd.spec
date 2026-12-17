@@ -43,7 +43,9 @@ BuildRequires:	ninja
 BuildRequires:	pkgconfig(libgps)
 BuildRequires:	pkgconfig(libpcap)
 BuildRequires:	pkgconfig(libusb-1.0)
-BuildRequires:	cmake(protobuf)
+# cmake(protobuf) is also provided by CMake's FindProtobuf module, so it
+# does not install the protobuf headers.
+BuildRequires:	pkgconfig(protobuf)
 BuildRequires:	cmake(gRPC)
 BuildRequires:	pkgconfig(ncurses)
 BuildRequires:	pkgconfig(orc-0.4)
