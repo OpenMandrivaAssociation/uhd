@@ -215,6 +215,7 @@ getent group usrp >/dev/null || groupadd -r usrp
 %exclude %{_datadir}/uhd/images
 %{_datadir}/uhd/cal
 %{_datadir}/uhd/rfnoc
+%{_datadir}/uhd/rfnoc-newmod
 %{_libexecdir}/uhd
 %{_mandir}/man1/*.1*
 
